@@ -1,0 +1,495 @@
+*{
+    padding: 0;
+    margin: 0;box-sizing: border-box;
+}
+body{
+    height: 200vh;
+}
+.container{
+    background: linear-gradient(90deg, #d1d3dd, #eaeaee);
+    display: flex;
+    height: 50%;
+    justify-content: center;
+    align-items: center;
+}
+.logo i{
+    font-size: 50px;
+    padding: 25px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid white;
+    color: #3391CF;
+    
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    margin: 30px;
+}
+.bloc{
+    background: linear-gradient(90deg,#3391CF,#305E82,#305E82);
+    height: 70%;
+}
+.bloc1{
+    margin-bottom: 50px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    gap: 15px;
+    text-align: center;
+   margin: 0 auto;
+   margin-bottom: 60px;
+   color: white;
+}
+.blocA i{
+    color: #959698;
+    font-size: 20px;
+}
+.texticone{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 75%;
+   margin: 0 auto;
+   color: white;
+}
+.ict{
+    display: flex;
+    gap: 14px;
+}
+.texticone i{
+    border: 2px solid rgba(255, 255, 255, 0.877);
+    border-radius: 50%;
+    color: white;
+    background-color: transparent;
+    padding: 5px;
+}
+.blocA{
+    background-color: white;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+
+}
+h2{
+    width: 90%;
+    margin-bottom: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 auto;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+input{
+    font-size: 40px;
+    border-radius: 10px;
+    border: 2px rgb(201, 199, 199) solid;
+    outline: none;
+    width: 95%;
+    margin: 0 auto;
+}
+::placeholder{
+    font-size: 15px;
+    color: #7B7B7B;
+}
+.nom, .mp, .oublié{
+    display: flex;
+    align-items: center;
+}
+a{
+    display: flex;
+    justify-content: flex-end;
+    color: #94DDFF;
+    text-decoration: none;
+}
+.oublié{
+    margin-bottom: 5px;
+}
+.conect ::placeholder{
+    color: white;
+}
+.bata{
+    background-color: #3391CF;
+    text-align: center;
+}
+.souvenir{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  color: #959698;
+}
+.conect{
+     margin: 0px auto;
+     width: 90%;
+
+}
+/* ==================== RESPONSIVITÉ ==================== */
+
+/* Très petits mobiles (moins de 480px) */
+@media (max-width: 480px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .bloc {
+        width: 100%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .blocA {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+    }
+    
+    .logo i {
+        font-size: 40px;
+        padding: 20px;
+    }
+    
+    .text {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+    
+    .text h1 {
+        font-size: 20px;
+    }
+    
+    .text p {
+        font-size: 12px;
+    }
+    
+    .texticone {
+        width: 90%;
+    }
+    
+    .ict span {
+        font-size: 11px;
+    }
+    
+    h2 {
+        font-size: 22px;
+        width: 100%;
+    }
+    
+    .info {
+        width: 100%;
+    }
+    
+    input {
+        font-size: 16px;
+    }
+    
+    ::placeholder {
+        font-size: 12px;
+    }
+    
+    .conect {
+        width: 100%;
+    }
+    
+    .bata {
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    a {
+        font-size: 12px;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    
+    .souvenir span {
+        font-size: 12px;
+    }
+}
+
+/* Mobiles moyens (481px à 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .bloc {
+        width: 100%;
+        height: auto;
+        padding-bottom: 50px;
+    }
+    
+    .blocA {
+        width: 80%;
+        height: auto;
+        padding: 40px 30px;
+    }
+    
+    .logo i {
+        font-size: 45px;
+        padding: 22px;
+    }
+    
+    .text {
+        width: 85%;
+    }
+    
+    .text h1 {
+        font-size: 24px;
+    }
+    
+    .text p {
+        font-size: 14px;
+    }
+    
+    .texticone {
+        width: 85%;
+    }
+    
+    .ict span {
+        font-size: 13px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    input {
+        font-size: 18px;
+    }
+    
+    ::placeholder {
+        font-size: 13px;
+    }
+    
+    .bata {
+        font-size: 15px;
+        padding: 12px;
+    }
+}
+
+/* Tablettes (769px à 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .bloc {
+        width: 55%;
+        height: auto;
+        padding-bottom: 50px;
+    }
+    
+    .blocA {
+        width: 45%;
+        height: auto;
+        padding: 40px 20px;
+    }
+    
+    .text h1 {
+        font-size: 22px;
+    }
+    
+    .text p {
+        font-size: 13px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    input {
+        font-size: 20px;
+    }
+    
+    ::placeholder {
+        font-size: 13px;
+    }
+    
+    .ict span {
+        font-size: 12px;
+    }
+}
+
+/* Petits écrans desktop (1025px à 1200px) */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .blocA {
+        width: 35%;
+    }
+    
+    .bloc {
+        width: 50%;
+    }
+    
+    h2 {
+        font-size: 32px;
+    }
+    
+    .text h1 {
+        font-size: 26px;
+    }
+}
+
+/* Très grands écrans (plus de 1200px) */
+@media (min-width: 1201px) {
+    .blocA {
+        width: 45%;
+    }
+    
+    .bloc {
+        width: 45%;
+    }
+    
+    .container {
+        height: 100vh;
+    }
+}
+
+/* Orientation paysage sur mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .bloc {
+        width: 100%;
+        padding-bottom: 20px;
+    }
+    
+    .blocA {
+        width: 100%;
+        padding: 30px 20px;
+    }
+    
+    .logo {
+        margin: 15px;
+    }
+    
+    .logo i {
+        font-size: 35px;
+        padding: 15px;
+    }
+    
+    .text {
+        margin-bottom: 20px;
+    }
+    
+    .text h1 {
+        font-size: 18px;
+    }
+    
+    .text p {
+        font-size: 11px;
+    }
+    
+    .texticone {
+        margin-bottom: 0;
+    }
+    
+    .ict {
+        gap: 10px;
+    }
+    
+    .ict span {
+        font-size: 10px;
+    }
+    
+    h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .info {
+        gap: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    
+    input {
+        padding: 5px;
+    }
+    
+    .bata {
+        padding: 8px;
+    }
+}
+
+/* Écrans très hauts (pour éviter l'étirement) */
+@media (min-height: 900px) and (max-width: 768px) {
+    body {
+        height: auto;
+    }
+    
+    .container {
+        min-height: 100vh;
+    }
+    
+    .bloc {
+        padding-bottom: 60px;
+    }
+    
+    .blocA {
+        padding: 50px 20px;
+    }
+}
+
+/* Ajustements pour les écrans entre 300px et 400px */
+@media (max-width: 380px) {
+    .text h1 {
+        font-size: 18px;
+    }
+    
+    .text p {
+        font-size: 10px;
+    }
+    
+    .ict span {
+        font-size: 9px;
+    }
+    
+    h2 {
+        font-size: 18px;
+    }
+    
+    .logo i {
+        font-size: 35px;
+        padding: 18px;
+    }
+    
+    .bata {
+        font-size: 12px;
+        padding: 10px;
+    }
+    
+    .souvenir span {
+        font-size: 10px;
+    }
+    
+    a {
+        font-size: 10px;
+    }
+    
+    ::placeholder {
+        font-size: 10px;
+    }
+}
